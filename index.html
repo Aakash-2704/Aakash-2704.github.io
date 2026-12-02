@@ -208,8 +208,8 @@ gold.write.<span class="f">saveAsTable</span>(<span class="s">"daily_summary"</s
     </div>
     <div>
       <div class="photo">
-        <div class="ini" aria-hidden="true">AD</div>
-        <img src="photo.jpg" alt="Portrait of Aakash Kumar Detne" onerror="this.remove()">
+        <div class="ini" id="ini" aria-hidden="true">AD</div>
+        <img src="photo.jpg" alt="Portrait of Aakash Kumar Detne" style="position:relative;z-index:1;background:var(--panel)" onload="document.getElementById('ini').remove()" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='photo.png'}else{this.remove()}">
       </div>
       <div class="facts">
         <div><span>Location</span><span>Hyderabad, India</span></div>
